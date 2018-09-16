@@ -6,6 +6,6 @@ On Thursday, with help from Blake, I continued to troubleshoot the problems with
 
 On Friday, I thought I would be able to begin the programming process, but first had to switch one circuit board out to have a resistor changed. Then, because of differences in extender length, I spent a little while searching for the correct extender before my original board was ready. Once I had the board back in place, I sought to remind myself of how to use termit and github to begin programming. I decided to start with work on the functioning of the project, since the user interface is essentially  complete. When I ran the code, I managed to break the plastic piece which pushes the marble up the ramp, but at least learned why the motor did not know where to stop. 
 
-I tried to attach a link. Not sure if it works, but this is the board that most of the assembly took place on. The power connector on the left (orange/red) distributes power not only to this board but also connected boards like the raspberry pi. 
+I tried to attach a link. Not sure if it works, but this is the board that most of the assembly took place on. The power connector on the left (orange/red) distributes power not only to this board but also connected boards like the raspberry pi.
 
-![](https://drive.google.com/open?id=1_6Ehe7726MSh4czdUUnBdB4BD4A9PDMu)
+https://drive.google.com/open?id=1_6Ehe7726MSh4czdUUnBdB4BD4A9PDMu
