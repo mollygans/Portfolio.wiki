@@ -8,4 +8,4 @@ On Friday, I thought I would be able to begin the programming process, but first
 
 I tried to attach a link. Not sure if it works, but this is the board that most of the assembly took place on. The power connector on the left (orange/red) distributes power not only to this board but also connected boards like the raspberry pi.
 
-https://drive.google.com/open?id=1_6Ehe7726MSh4czdUUnBdB4BD4A9PDMu
+[[pictures/IMG_0053(1).jpg]]
