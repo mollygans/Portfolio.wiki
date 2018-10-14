@@ -1,3 +1,4 @@
+October 1-5
 Monday: Absent
 
 Tuesday: I finally received the pieces I needed from the machine shop and tapped the holes. I had to return a few more times because of missing holes, but was able to start the reassembly process. I began by reassembling the bottom and the pulley tree, trying to use assembled perpetual motion machines as a guide. I spent a lot of time taking the partially assembled project back apart to fix mistakes, which was frustrating, but rewarding. 
