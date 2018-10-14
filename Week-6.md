@@ -1,3 +1,5 @@
+September 24-28
+
 Monday: I went to the machine shop with printouts of both of the pieces I wanted laser cut and worked with them to do so. The pieces also have specialty holes that cannot be cut with the laser cutter, so once they were finished with laser cutting they had to be drilled and tapped with a mill. Since this was going to take longer than I wanted to wait, I got started on soldering rows of header pins onto the Cyprus boards. 
 
 Tuesday: Machine shop still had not finished my parts, so I continued soldering pins onto the remaining Cyprus. Then, I added a five strip header pin to all of the boards so that they could connect to each other. 
