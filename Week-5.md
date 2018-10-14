@@ -1,3 +1,5 @@
+September 17-21
+
 On Monday I truly began debugging the code. I started on the ramp and used guess and check to try and understand what parts of the code controlled the movement of the ramp. Eventually, I discovered that I could change the ramp length so that the motor would not overrun at the top and make a horrible noise. Thus, I learned how the limit switches can be used to ‘home’ the ball on the ramp. 
 
 On Tuesday, I moved on to the gate and staircase, which were responding incorrectly to ports. In order to try and get them to respond to their respective buttons, I isolated each piece and tried omitting different lines of code and observing the effect. Eventually, I figured out that the orientation of the connector for the motor of the staircase was incorrect, and resulting in no power being received by the motor. When I fixed this and switched the corresponding ports in the code, I was able to reprogram the gate and staircase to respond appropriately. 
