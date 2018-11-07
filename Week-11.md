@@ -1,0 +1,7 @@
+Oct. 29-Nov. 2
+
+Monday: I worked on the One Calorie Workout project because of its imminent deadline (November 3th). The new Cyprus board I made last week needed to be connected into the circuit, and had to be programmed and tested. Albert and I troubleshooted the new board, and tested each of the sensors to make sure that connections to the project were sound. 
+
+Tuesday/Wednesday: The entire cause of the One Calorie Workout’s burnout was a surge of power from the generator and the failure of a fuse. Thus, in order to prevent the board from burning out again, I replaced the fuse and added a 5 amp voltage divider. The voltage divider works by passing current through resistors and splitting current into branches until the desired ampere value is reached. To create this, I soldered wire and resistors together, shrink wrapped the entire complex, and soldered it to a connector board. 
+
+Thursday/Friday: I started working on creating the schematic and PCB layout for the MiniGen and Attenator breadboard circuit. I created custom components and tried to research what the MiniGen pin assignments were only to find out I was reading the pin configuration for a chip on the MiniGen, rather than the MiniGen itself. Once I had discovered this, I was able to create the custom component for my schematic. I also created a custom component for the DS1807 chip in the breadboard circuit using online documentation.
