@@ -1,0 +1,7 @@
+ Nov. 5-9
+
+Monday/Tuesday: I continued working on the footprints for the MiniGen/Attenator Circuit, and started helping Blake replace the electrical and hardware for the Bernoulli. The Bernoulli previously contained Stepper motors and a Slush Engine board to control the horizontal motion of the air tube. However, this system is less powerful than using O-drive motors and boards, and simpler than using a Slush Engine. Therefore, we replaced the stepper motors and added one O-Drive motor in its place. Furthermore, I removed the Slush Engine board, disconnected the wiring, and removed the screws to reorganize the layout of the acrylic mountings for the various PCBs in the project. 
+
+Wednesday/Thursday: My friend Sammy is beginning to do hardware for her project, the Snake Pendulum, which requires the use of pneumatic cylinders. Together, we began to learn and assemble the tubing for her project. The base for a pneumatic piston system has three entry/exit terminals for compressed air, which can be programmed to be released from one of two holes on top of the base. Since there is only required one source of compressed air, we use a specially designed tape to lubricate the plugs and ensure a sealed fit. We are waiting for the tubing to arrive so that we can finish the assembly of the cylinder. I also created a power chord for the Bernoulli to connect from the O-Drive to the power supply, with tinned ends on one side and crimps on the other. 
+
+Friday: absent 
