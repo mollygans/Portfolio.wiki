@@ -1,3 +1,5 @@
+September 4-7
+
 On Tuesday, I worked on my code from last week in pong to successfully implement the joystick. We discovered that we could in fact use pygame, so I used online documentaries of implementing pygame to add the joystick to my code that could move in both the x and y directions. Then I created an ellipse, with the hope of adding a feature of rotation to the game– upon hitting the paddle, the ellipse would switch directions of rotation. To do this, I implemented a feature of angle that could change in the graphics. Then I could later call this feature to change systematically, and rotate the ellipse.
 
 On Wednesday, we began official work on projects. Since I am more interested in the electrical side of software, I helped the hardware section fix issues to allow programmers to do work. I assembled power connectors/headers and then modified pin strips to be 2,3, or 8 pins long for various parts of the common circuit board we use. In order for programming to start on one project, they needed a board with a motor and necessary pins, so I soldered in the needed pins and passed on the board to programming. 

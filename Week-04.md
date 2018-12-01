@@ -1,3 +1,5 @@
+September 10-14
+
 On Monday and Tuesday, I continued assembly of the circuitry for the remaining perpetual motion and robotic arm projects. We were asked to document using photographs the way to assemble the boards, connections, and wires so that we could teach other people trying to assemble their projects and be able to troubleshoot. I learned a lot about what exactly was happening in the boards of our projects, and how they function together to create desired effects. I also learned that clear documentation is important and although it is obvious when the assembly is fresh in your mind, it is much harder to understand what is connected after the fact. Luckily, the more that we assembled, the more efficient we could be. 
 
 On Wednesday, everyone was assigned pairs and projects to work on. I was assigned to work with Matthew, and the remaining perpetual motion project, which had some assembly errors and missing parts. I spent the majority of the period setting up the hardware and setting up our station, in the hopes of beginning to work on the code on Thursday. While I attempted to get everything set up hardware wise, I ran into trouble getting the touch screen monitor to receive a signal. I asked for help from Blake to troubleshoot, and the monitor apparently does not accept signal through HDMI. Tomorrow, we will switch to a mini displayport cable and hopefully receive a signal.
@@ -6,6 +8,6 @@ On Thursday, with help from Blake, I continued to troubleshoot the problems with
 
 On Friday, I thought I would be able to begin the programming process, but first had to switch one circuit board out to have a resistor changed. Then, because of differences in extender length, I spent a little while searching for the correct extender before my original board was ready. Once I had the board back in place, I sought to remind myself of how to use termit and github to begin programming. I decided to start with work on the functioning of the project, since the user interface is essentially  complete. When I ran the code, I managed to break the plastic piece which pushes the marble up the ramp, but at least learned why the motor did not know where to stop. 
 
-I tried to attach a link. Not sure if it works, but this is the board that most of the assembly took place on. The power connector on the left (orange/red) distributes power not only to this board but also connected boards like the raspberry pi.
+This is an unassembled board (RPiMB) that most of the assembly took place on. The power connector on the left (orange/red) distributes power not only to this board but also connected boards like the raspberry pi.
 
-https://drive.google.com/open?id=1_6Ehe7726MSh4czdUUnBdB4BD4A9PDMu
+[[pictures/IMG_0053 (1).jpg]]
