@@ -10,4 +10,4 @@ On Thursday, I developed my first layout of the board. I chose the orientation a
 
 On Friday, I changed the layout to have capacitors between power and ground on both the Minigen and DS1807 chips. The capacitor serves to regulate the current entering and exiting the chip by storing and releasing charge, effectively moderating the natural fluctuations in current. I also rotated the power terminals to face outwards for improved access. I continued drafting different possible layouts to see if there was a better method than what I had come up with. 
 
-Figure 1: My first rendition of the layout for the board. As you can see, the traces are messy and inefficient for the simplicity of the circuit. [[IMG_6452.jpg]]
+Figure 1: My first rendition of the layout for the board. As you can see, the traces are messy and inefficient for the simplicity of the circuit. [IMG_6452.jpg]
