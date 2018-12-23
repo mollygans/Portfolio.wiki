@@ -10,4 +10,5 @@ Thursday: After I implemented these changes, the majority of pins in my copper p
 
 Friday: We cleaned all of P1 today in preparation for the long break, and had a holiday party to celebrate the end of school and holiday season. 
 
+This is the new layout for the Function Generator Board. 
 [[pictures/IMG_6522.jpeg]]
