@@ -8,3 +8,4 @@ On Wednesday, I finally ordered the Function Generator board! Now that I am not 
 
 On Thursday and Friday, I continued helping Blake rewire the Bernoulli, as well as clean the acrylic plates, and test the strength of the new stepper motor (which controls the tilt). 
 
+Figure 1: [[pictures/IMG_6641.jpg]]
