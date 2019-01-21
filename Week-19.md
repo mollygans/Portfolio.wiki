@@ -10,4 +10,8 @@ On Thursday, I made a new cable running from the power strip to the power supply
 
 On Friday, I remade a power cable for the air compressor in the Snake Pendulum, which required taking apart a portion of the compressor to understand connections. Essentially, once entering the compressor, the cable split into ground (green), source (black), and return (white) wires that then were crimped to other cables. I significantly shortened the cable, stripped, and crimped the ends before rebuilding the compressor. I also tried (in vain) to dry out the piece of laser cut rubber for the Bernoulli that was oozing so that it can get installed.
 
+Figure 1: The schematic for the key switch circuit installed in all the projects. We used this as a guide to build the one for the Snake Pendulum.
 [[pictures/IMG_6665.jpg]]
+
+Figure 2: The inside of the compressor, displaying the connected return wires and source wires.
+[[pictures/IMG_6671.jpg]]
