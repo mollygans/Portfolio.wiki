@@ -7,3 +7,6 @@ On Wednesday, I worked on touching up the frayed edges of the astroturf with a s
 On Thursday, Blake and I put in the new piece of rubber. Unfortunately, the screw holes on the new nozzle which the air flows through were closer together than the ones drilled in the project, so I spent the period in the machine shop drilling the holes to be larger. Once this had been done, we were able to install the piece of rubber. Then, the plastic part of the key switch broke apart from the metal socket, causing us to have to redo the key switch wiring. We got a new key switch, attached the removable wires, and crimped the ends of the ones we could not reattach. 
 
 On Friday, I went to MOXI with a few other DPEA students to talk about our projects with a few news media outlets. We were interviewed about what our projects did, how they were made, what our role in their creation was, and what we hoped others could gain from our projects. Although it was certainly nerve racking, it was also a rewarding experience getting to see people interact with and appreciate the projects we have been working on.
+
+Figure 1: I was too busy to take pictures this week, but here is the result of our visit to MOXI!
+[[pictures/IMG_6726.JPG]]
