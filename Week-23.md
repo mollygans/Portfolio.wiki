@@ -12,3 +12,6 @@ Figure 1: The circuitry of the board. This does not show the modifications made 
 
 [[pictures/IMG_6784.jpg]]
 
+Figure 2: The first iteration schematic.
+
+[[pictures/IMG_6787.jpg]]
