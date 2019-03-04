@@ -11,4 +11,4 @@ On Friday, I started trying to pick apart the schematic and understand what aspe
 Figure 1: The schematic of the Bidirectional Logic Convertor.
 [[pictures/IMG_6838.jpg]]
 Figure 2: The PCB
-[[pictures/IMG_6839.jpg]]
+[[pictures/IMG_6837.jpg]]
