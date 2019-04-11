@@ -11,4 +11,4 @@ On Thursday, I worked once again on the Bidirectional Logic Converter to fix som
 On Friday, I made the key switch with Sammy for the Tippy Maze. We didn’t have the exact length between the panel and reciprocal, so we had to estimate all wire lengths. However, with that done, the Tippy Maze is nearly done with all electrical. I also reviewed my layout of the DPEA IO Hat and released I needed to add multiple components, and change some of the wiring. 
 
 Figure 1: Completed initial layout of DPEA IO Hat Board.
-[[pictures//IMG_7703.jpg]]
+[pictures//IMG_7703.jpg]
