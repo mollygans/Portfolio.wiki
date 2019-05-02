@@ -10,3 +10,6 @@ Friday: absent
 
 Figure 1: The partially-assembled electrical for Rube Goldberg.
 [[pictures/IMG_7811.jpg]]
+
+Figure 2: Update on DPEA IO Hat board.
+[[pictures/IMG_7769.jpg]]
